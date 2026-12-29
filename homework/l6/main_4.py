@@ -37,7 +37,6 @@ while True:
         valid2 = [valid[i] for i in range(len(valid)) if valid[i][1] == surname]
         if len(valid2) > 0:
             print(valid2[0][2])
-            break
         else:
             print("არ არის მოცემული გვარი")
     else:
